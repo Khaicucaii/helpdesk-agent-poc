@@ -1,0 +1,26 @@
+[
+  {
+    "sku": "KB-K2",
+    "name": "Bàn phím cơ Keychron K2",
+    "price_vnd": 1850000,
+    "stock": 12
+  },
+  {
+    "sku": "MS-G304",
+    "name": "Chuột không dây Logitech G304",
+    "price_vnd": 790000,
+    "stock": 25
+  },
+  {
+    "sku": "HP-XM5",
+    "name": "Tai nghe Sony WH-1000XM5",
+    "price_vnd": 6490000,
+    "stock": 0
+  },
+  {
+    "sku": "CB-ANKER",
+    "name": "Cáp sạc nhanh USB-C Anker 100W",
+    "price_vnd": 290000,
+    "stock": 40
+  }
+]

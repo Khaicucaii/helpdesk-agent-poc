@@ -1,0 +1,29 @@
+[
+  {
+    "order_id": "KT1001",
+    "customer": "Nguyễn Văn An",
+    "phone": "0901234567",
+    "item": "Bàn phím cơ Keychron K2",
+    "total_vnd": 1850000,
+    "status": "Đang giao hàng",
+    "eta": "2026-12-14"
+  },
+  {
+    "order_id": "KT1002",
+    "customer": "Trần Thị Bình",
+    "phone": "0912345678",
+    "item": "Chuột không dây Logitech G304",
+    "total_vnd": 790000,
+    "status": "Đã giao thành công",
+    "eta": "2026-12-10"
+  },
+  {
+    "order_id": "KT1003",
+    "customer": "Lê Minh Châu",
+    "phone": "0987654321",
+    "item": "Tai nghe Sony WH-1000XM5",
+    "total_vnd": 6490000,
+    "status": "Đang chuẩn bị hàng",
+    "eta": "2026-12-16"
+  }
+]
