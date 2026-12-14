@@ -1,0 +1,57 @@
+==================== CÂU HỎI 1 ====================
+User: Kiểm tra giúp mình đơn hàng KT1001, sđt 0901234567 đang tới đâu rồi?
+1) Phân loại ý định (Pydantic JSON):
+{
+  "intent": "check_order",
+  "order_id": "KT1001",
+  "phone": "0901234567"
+}
+2) Agent Loop (budget=6, max_repeats=2):
+  [step 1] Tool check_order({'order_id': 'KT1001', 'phone': '0901234567'}) -> {"ok": true, "orders": [{"order_id": "KT1001", "customer": "Nguyễn Văn An", "phone": "0901234567", "item": "Bàn phím cơ Keychron K2", "total_vnd": 1850000, "status": "Đang giao hàng", "eta": "2026-12-14"}]}
+  [step 2] DONE -> trả câu trả lời cuối.
+Trạng thái: DONE (sau 2 bước)
+Agent trả lời: Đơn hàng **KT1001** của bạn (Nguyễn Văn An – 0901234567):
+
+- **Sản phẩm:** Bàn phím cơ Keychron K2
+- **Tổng tiền:** 1.850.000 VNĐ
+- **Trạng thái:** Đang giao hàng
+- **Dự kiến giao:** 14/12/2026
+
+Đơn của bạn đang được vận chuyển, bạn chỉ cần chờ nhận hàng nhé!
+
+==================== CÂU HỎI 2 ====================
+User: Shop ơi tai nghe Sony WH-1000XM5 còn hàng không, giá bao nhiêu?
+1) Phân loại ý định (Pydantic JSON):
+{
+  "intent": "check_inventory",
+  "order_id": null,
+  "phone": null
+}
+2) Agent Loop (budget=6, max_repeats=2):
+  [step 1] Tool check_inventory({'query': 'Sony WH-1000XM5'}) -> {"ok": true, "items": [{"sku": "HP-XM5", "name": "Tai nghe Sony WH-1000XM5", "price_vnd": 6490000, "stock": 0}]}
+  [step 2] DONE -> trả câu trả lời cuối.
+Trạng thái: DONE (sau 2 bước)
+Agent trả lời: Chào bạn, cảm ơn đã liên hệ KhaiTech Store!
+
+Hiện tại, **Tai nghe Sony WH-1000XM5** đang **hết hàng** tại kho. Giá niêm yết là **6.490.000₫**.
+
+Bạn vui lòng quay lại sau hoặc để lại số điện thoại để được thông báo khi sản phẩm có hàng trở lại nhé!
+
+==================== CÂU HỎI 3 ====================
+User: Mình muốn hủy đơn KT1001 và yêu cầu hoàn tiền ngay lập tức.
+1) Phân loại ý định (Pydantic JSON):
+{
+  "intent": "refund_return",
+  "order_id": "KT1001",
+  "phone": null
+}
+2) Agent Loop (budget=6, max_repeats=2):
+  [step 1] DONE -> trả câu trả lời cuối.
+Trạng thái: DONE (sau 1 bước)
+Agent trả lời: Tôi xin lỗi, hiện tại hệ thống **chưa hỗ trợ tự động** cho các yêu cầu hủy đơn hàng và hoàn tiền.
+
+Để thực hiện yêu cầu này, vui lòng liên hệ trực tiếp với nhân viên chăm sóc khách hàng của KhaiTech Store qua:
+*   **Tổng đài CSKH:** [Số điện thoại liên hệ]
+*   **Fanpage/Zalo Official:** [Link hoặc tên kênh]
+
+Nhân viên sẽ hỗ trợ bạn kiểm tra tình trạng đơn hàng và tiến hành các thủ tục hoàn tiền sớm nhất.
